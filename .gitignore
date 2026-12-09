@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Secretos y variables de entorno
+.env
+.env.*
+default-env.json
+
+# Salidas de compilacion y registros
+dist/
+gen/
+*.log
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
