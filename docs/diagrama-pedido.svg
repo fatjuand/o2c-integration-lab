@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" width="1280" height="700" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
+  <title id="t">Recorrido de un pedido, de principio a fin</title>
+  <desc id="d">Un pedido entra, se revisa, se traduce, se guarda y se avisa. Si falla en la revisión, la traducción o el guardado, queda anotado en una lista de errores, se corrige y se vuelve a enviar.</desc>
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/>
+    </marker>
+    <marker id="flechaError" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8C1D18"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="700" fill="#FFFFFF"/>
+
+  <text x="640" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#14213D">El recorrido de un pedido</text>
+  <text x="640" y="82" text-anchor="middle" font-size="18" fill="#3D4A5C">Desde que el cliente lo envía hasta que queda guardado y avisado</text>
+
+  <!-- Camino normal -->
+  <text x="60" y="135" font-size="16" font-weight="700" fill="#1F3A5F">CAMINO NORMAL</text>
+
+  <g stroke-width="3">
+    <!-- 1 -->
+    <rect x="60" y="150" width="200" height="140" rx="14" fill="#E8F1FB" stroke="#1F3A5F"/>
+    <!-- 2 -->
+    <rect x="300" y="150" width="200" height="140" rx="14" fill="#E8F1FB" stroke="#1F3A5F"/>
+    <!-- 3 -->
+    <rect x="540" y="150" width="200" height="140" rx="14" fill="#E8F1FB" stroke="#1F3A5F"/>
+    <!-- 4 -->
+    <rect x="780" y="150" width="200" height="140" rx="14" fill="#E8F1FB" stroke="#1F3A5F"/>
+    <!-- 5 -->
+    <rect x="1020" y="150" width="200" height="140" rx="14" fill="#E3F4E8" stroke="#1B5E36"/>
+  </g>
+
+  <!-- Flechas normales -->
+  <g stroke="#1F3A5F" stroke-width="4" fill="none">
+    <line x1="260" y1="220" x2="298" y2="220" marker-end="url(#flecha)"/>
+    <line x1="500" y1="220" x2="538" y2="220" marker-end="url(#flecha)"/>
+    <line x1="740" y1="220" x2="778" y2="220" marker-end="url(#flecha)"/>
+    <line x1="980" y1="220" x2="1018" y2="220" marker-end="url(#flecha)"/>
+  </g>
+
+  <!-- Números -->
+  <g font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">
+    <circle cx="90" cy="180" r="18" fill="#1F3A5F"/><text x="90" y="186">1</text>
+    <circle cx="330" cy="180" r="18" fill="#1F3A5F"/><text x="330" y="186">2</text>
+    <circle cx="570" cy="180" r="18" fill="#1F3A5F"/><text x="570" y="186">3</text>
+    <circle cx="810" cy="180" r="18" fill="#1F3A5F"/><text x="810" y="186">4</text>
+    <circle cx="1050" cy="180" r="18" fill="#1B5E36"/><text x="1050" y="186">5</text>
+  </g>
+
+  <!-- Títulos de caja -->
+  <g font-size="22" font-weight="700" text-anchor="middle" fill="#14213D">
+    <text x="160" y="226">Entra el pedido</text>
+    <text x="400" y="226">Se revisa</text>
+    <text x="640" y="226">Se traduce</text>
+    <text x="880" y="226">Se guarda</text>
+    <text x="1120" y="226">Se avisa</text>
+  </g>
+
+  <!-- Descripciones -->
+  <g font-size="15" text-anchor="middle" fill="#2B3646">
+    <text x="160" y="254">Llega por una web</text>
+    <text x="160" y="274">o una aplicación</text>
+    <text x="400" y="254">Está completo y</text>
+    <text x="400" y="274">bien escrito</text>
+    <text x="640" y="254">Pasa al formato del</text>
+    <text x="640" y="274">sistema de la empresa</text>
+    <text x="880" y="254">Queda registrado en</text>
+    <text x="880" y="274">el sistema</text>
+    <text x="1120" y="254">Se notifica a quien</text>
+    <text x="1120" y="274">corresponde</text>
+  </g>
+
+  <!-- Camino de error -->
+  <text x="1220" y="395" text-anchor="end" font-size="16" font-weight="700" fill="#8C1D18">SI ALGO FALLA</text>
+
+  <!-- Flechas punteadas de error: desde pasos 2, 3 y 4 hacia la caja de error -->
+  <g stroke="#8C1D18" stroke-width="3.5" fill="none" stroke-dasharray="10 7">
+    <line x1="400" y1="290" x2="400" y2="458" marker-end="url(#flechaError)"/>
+    <line x1="640" y1="290" x2="640" y2="458" marker-end="url(#flechaError)"/>
+    <line x1="880" y1="290" x2="880" y2="458" marker-end="url(#flechaError)"/>
+  </g>
+  <text x="414" y="345" font-size="15" fill="#8C1D18">Faltan datos</text>
+  <text x="654" y="345" font-size="15" fill="#8C1D18">No se puede traducir</text>
+  <text x="894" y="345" font-size="15" fill="#8C1D18">No se puede guardar</text>
+
+  <!-- Caja de error -->
+  <rect x="320" y="460" width="640" height="110" rx="14" fill="#FDECEA" stroke="#8C1D18" stroke-width="3.5" stroke-dasharray="10 7"/>
+  <path d="M356,520 l24,-42 l24,42 z" fill="#8C1D18"/>
+  <text x="380" y="512" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">!</text>
+  <text x="440" y="508" font-size="22" font-weight="700" fill="#5F1410">Queda anotado en la lista de errores</text>
+  <text x="440" y="536" font-size="16" fill="#3F1411">Con el motivo, para que alguien lo corrija</text>
+
+  <!-- Flecha de reenvío -->
+  <path d="M320,515 H110 V298" stroke="#8C1D18" stroke-width="3.5" fill="none" stroke-dasharray="10 7" marker-end="url(#flechaError)"/>
+  <text x="126" y="400" font-size="15" fill="#8C1D18">Se corrige y</text>
+  <text x="126" y="420" font-size="15" fill="#8C1D18">se vuelve a enviar</text>
+
+  <!-- Leyenda -->
+  <g transform="translate(60,610)">
+    <text x="0" y="0" font-size="16" font-weight="700" fill="#14213D">Cómo leer el dibujo</text>
+    <line x1="0" y1="28" x2="60" y2="28" stroke="#1F3A5F" stroke-width="4" marker-end="url(#flecha)"/>
+    <text x="78" y="33" font-size="15" fill="#2B3646">Línea continua: el pedido sale bien y sigue al siguiente paso</text>
+    <line x1="0" y1="58" x2="60" y2="58" stroke="#8C1D18" stroke-width="3.5" stroke-dasharray="10 7" marker-end="url(#flechaError)"/>
+    <text x="78" y="63" font-size="15" fill="#2B3646">Línea punteada: algo falló y el pedido se desvía a la lista de errores</text>
+  </g>
+  <text x="1220" y="672" text-anchor="end" font-size="13" fill="#3D4A5C">Propuesta v0.1 · KAN-6 · diciembre de 2026</text>
+</svg>

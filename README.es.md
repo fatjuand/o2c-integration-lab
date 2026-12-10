@@ -1,6 +1,6 @@
 # Laboratorio de pedidos (o2c-integration-lab)
 
-> **BORRADOR** para revisión de la Nene (KAN-6). El diagrama está pendiente: lo diseña ella.
+> **BORRADOR** para revisión de la Nene (KAN-6). El diagrama es una propuesta inicial: la versión final la diseña ella.
 
 ## Qué es este proyecto
 
@@ -19,7 +19,9 @@ Es un proyecto de aprendizaje. No usa datos de ninguna empresa real ni un sistem
 
 **Un ejemplo de otro mundo:** un cliente pide una cita por WhatsApp, la recepción confirma que hay espacio, la anota en la agenda y avisa al tatuador. Si la cita no se puede anotar, queda en una lista para llamar al cliente.
 
-<!-- Aquí va el diagrama del recorrido del pedido (docs/diagrama-pedido.png). Lo diseña la Nene. -->
+![Recorrido de un pedido: entra, se revisa, se traduce, se guarda y se avisa. Si algo falla, queda anotado en la lista de errores, se corrige y se vuelve a enviar.](docs/diagrama-pedido.png)
+
+*Propuesta v0.1. La Nene diseña la versión final.*
 
 ## Cómo está organizado
 
